@@ -3,7 +3,7 @@
    Edit this file to change what the site says. No build step needed.
    ========================================================================= */
 window.PORTFOLIO = {
-  name: "Muhammad Farhan",
+  name: "Farhan",
   shortName: "Farhan",
   role: "Senior Android Developer",
   roles: ["Senior Android Developer", "Kotlin & Jetpack Compose", "Crypto wallets & fintech", "Clean Architecture · MVVM / MVI"],

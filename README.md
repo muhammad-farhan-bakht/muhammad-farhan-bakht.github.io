@@ -1,4 +1,4 @@
-# Muhammad Farhan · Android portfolio
+# Farhan · Android portfolio
 
 Live: https://muhammad-farhan-bakht.github.io/
 
