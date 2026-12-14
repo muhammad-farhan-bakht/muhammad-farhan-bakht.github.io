@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Muhammad Farhan · Senior Android Developer</title>
+  <meta name="description" content="Senior Android developer building crypto, fintech and consumer apps in Kotlin and Jetpack Compose. Based in Karachi, working remotely.">
+  <meta name="theme-color" content="#0b1120">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300..800&family=JetBrains+Mono:wght@400..600&family=Space+Grotesk:wght@500..700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0&display=block">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="progress" aria-hidden="true"></div>
+  <div class="spotlight" aria-hidden="true"></div>
+  <div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+
+  <header class="nav" id="nav">
+    <div class="wrap nav__inner">
+      <a class="logo mono" href="#hero">&lt;Farhan /&gt;</a>
+      <nav class="nav__links" id="nav-links" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn--primary btn--sm magnetic nav__cta" href="#contact">Hire me</a>
+      <button class="nav__toggle" id="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="grid-bg" aria-hidden="true"></div>
+      <div class="wrap hero__inner">
+        <div class="hero__text">
+          <span class="pill mono reveal"><span class="dot"></span>Open to senior Android roles</span>
+          <h1 class="hero__title">
+            <span class="line"><span class="split">Hi, I'm Farhan.</span></span>
+            <span class="line"><span class="split">I build <em class="grad">Android apps</em></span></span>
+            <span class="line"><span class="split">people trust with money.</span></span>
+          </h1>
+          <p class="hero__role mono reveal"><span class="i" aria-hidden="true">terminal</span><span id="typed"></span><span class="caret" aria-hidden="true"></span></p>
+          <p class="hero__summary reveal" id="summary"></p>
+          <div class="hero__actions reveal">
+            <a class="btn btn--primary magnetic" href="#work">See my apps <span class="i" aria-hidden="true">arrow_downward</span></a>
+            <a class="btn btn--ghost magnetic" href="#contact">Get in touch</a>
+          </div>
+          <div class="socials reveal" id="socials"></div>
+        </div>
+        <div class="hero__visual reveal">
+          <div class="avatar-ring">
+            <div class="avatar-ring__spin"></div>
+            <img id="hero-photo" alt="Portrait of Muhammad Farhan">
+          </div>
+          <div class="float-card float-card--a"><span class="i" aria-hidden="true">bolt</span><div><small>Kotlin</small><b>Jetpack Compose</b></div></div>
+          <div class="float-card float-card--b"><span class="i" aria-hidden="true">verified_user</span><div><small>Experience</small><b>8+ years</b></div></div>
+          <div class="float-card float-card--c mono"><div>fun build() = <span class="grad">ship()</span></div></div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about" aria-label="Scroll to About"><span></span></a>
+    </section>
+
+    <div class="marquee" aria-hidden="true"><div class="marquee__track" id="marquee"></div></div>
+
+    <section class="section" id="about">
+      <div class="wrap">
+        <div class="section__head reveal">
+          <span class="eyebrow mono">01 · About</span>
+          <h2>Fintech-grade Android, <span class="grad">end to end</span>.</h2>
+        </div>
+        <div class="about">
+          <div class="about__text reveal">
+            <p>I started as an Android intern in 2017 and have shipped apps every year since, from a crypto exchange with MPC wallet signing to banking, healthcare, ride-hailing, messaging and point-of-sale tablet apps. My work includes UBL Funds, with 500K+ downloads, which I took through a bank-grade penetration test as the sole Android developer.</p>
+            <p>Today I'm a Senior Android Developer at an Australian fintech company, working fully remote with a distributed team and building products for Australian and international clients. I write Kotlin and Jetpack Compose on Clean Architecture (MVVM/MVI, Coroutines, Hilt), and I care about apps that feel fast, stay secure and are easy for the next developer to change.</p>
+          </div>
+          <div class="stats" id="stats"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="work">
+      <div class="wrap">
+        <div class="section__head reveal">
+          <span class="eyebrow mono">02 · Selected work</span>
+          <h2>Tap an app. <span class="grad">Swipe through it.</span></h2>
+          <p class="muted">Pick a project to load it on the device. Swipe, drag, use the arrows or your keyboard to move between screens.</p>
+        </div>
+        <div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
+        <div class="showcase" id="showcase">
+          <ul class="showcase__list" id="project-list" role="tablist" aria-label="Projects"></ul>
+          <div class="showcase__stage" id="stage">
+            <div class="device device--phone" id="device">
+              <div class="device__glow"></div>
+              <div class="device__frame">
+                <span class="device__btn device__btn--power"></span>
+                <span class="device__btn device__btn--vol"></span>
+                <div class="device__screen" id="screen" tabindex="0" role="group" aria-label="App screens. Use the left and right arrow keys.">
+                  <span class="device__camera"></span>
+                  <div class="slides" id="slides"></div>
+                  <div class="device__loader" id="loader"></div>
+                </div>
+              </div>
+            </div>
+            <div class="stage__controls">
+              <button class="round-btn" id="prev" type="button" aria-label="Previous screen"><span class="i" aria-hidden="true">chevron_left</span></button>
+              <div class="dots" id="dots"></div>
+              <button class="round-btn" id="next" type="button" aria-label="Next screen"><span class="i" aria-hidden="true">chevron_right</span></button>
+            </div>
+          </div>
+          <article class="showcase__detail" id="detail" role="tabpanel" aria-live="polite"></article>
+        </div>
+        <div class="live-apps" id="live-apps"></div>
+        <h3 class="sub-head reveal">More apps I've worked on</h3>
+        <div class="archive" id="archive"></div>
+        <h3 class="sub-head reveal">Open source on GitHub</h3>
+        <div class="repos" id="repos"></div>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="wrap">
+        <div class="section__head reveal">
+          <span class="eyebrow mono">03 · Experience</span>
+          <h2>Eight years, <span class="grad">five teams</span>.</h2>
+        </div>
+        <div class="timeline" id="timeline">
+          <div class="timeline__line" aria-hidden="true"><span id="timeline-fill"></span></div>
+        </div>
+        <div class="edu" id="education"></div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="skills">
+      <div class="wrap">
+        <div class="section__head reveal">
+          <span class="eyebrow mono">04 · Skills</span>
+          <h2>The toolkit behind <span class="grad">the apps</span>.</h2>
+        </div>
+        <div class="bento" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="testimonials" hidden>
+      <div class="wrap">
+        <div class="section__head reveal">
+          <span class="eyebrow mono">05 · Kind words</span>
+          <h2>What people I've worked with <span class="grad">say</span>.</h2>
+        </div>
+        <div class="quotes" id="quotes"></div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="wrap contact__inner">
+        <div class="reveal">
+          <span class="eyebrow mono">Contact</span>
+          <h2 class="contact__title">Let's build something <span class="grad">people use</span>.</h2>
+          <p class="muted">I'm open to senior Android roles, contract work and interesting mobile projects. Send a message or copy my email.</p>
+          <div class="contact__quick">
+            <button class="btn btn--ghost magnetic" id="copy-email" type="button"><span class="i" aria-hidden="true">content_copy</span><span id="email-label"></span></button>
+            <div class="socials" id="socials-2"></div>
+          </div>
+        </div>
+        <form class="form card reveal" id="contact-form">
+          <div class="form__row">
+            <label>Your name<input name="name" autocomplete="name" required></label>
+            <label>Your email<input name="email" type="email" autocomplete="email" required></label>
+          </div>
+          <label>Subject<input name="subject" required></label>
+          <label>Message<textarea name="message" rows="5" required></textarea></label>
+          <button class="btn btn--primary magnetic" type="submit"><span class="i" aria-hidden="true">send</span>Send email</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <span>© <span id="year"></span> Muhammad Farhan</span>
+      <span class="mono muted">Built by hand · no frameworks · <a href="#hero">back to top ↑</a></span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status"><span class="i" aria-hidden="true">check_circle</span><span id="toast-msg"></span></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
